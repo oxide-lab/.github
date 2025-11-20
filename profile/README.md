@@ -16,15 +16,8 @@ The flagship application is designed to run powerful AI models completely offlin
 
 ### 🚀 Project Goals
 *   **Privacy First**: Empowering users with AI that respects data sovereignty.
-*   **Edge Performance**: Leveraging `Rust` and `Candle` to bring high-performance inference to consumer hardware.
+*   **Edge Performance**: Leveraging `Rust` to bring high-performance inference to consumer hardware.
 *   **Open Source**: Transparent software built for the community.
-
-### 🛠️ Tech Stack
-| Component | Technology |
-| :--- | :--- |
-| **Core** | Rust 🦀 |
-| **Frontend** | Svelte 5 + Tauri v2 |
-| **Inference** | Hugging Face Candle |
 
 ---
 
