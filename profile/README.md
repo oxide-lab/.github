@@ -4,8 +4,9 @@
 
 ### Local. Private. Rusty.
 
-**Oxide Lab** is an open research initiative dedicated to building efficient, privacy-first AI tools. <br>
-We believe in the power of local inference and the elegance of Rust.
+**Oxide Lab** is a personal open research project dedicated to building efficient, privacy-first AI tools.
+
+The flagship application is designed to run powerful AI models completely offline on your device — ensuring no data ever leaves your machine.
 
 [Website](https://oxidelab.tech) • [Hugging Face](https://huggingface.co/oxide-lab) • [Developer](https://github.com/ferrismind)
 
@@ -13,17 +14,17 @@ We believe in the power of local inference and the elegance of Rust.
 
 ---
 
-### 🚀 Our Mission
-*   **Privacy First**: Empowering users with AI that respects their data sovereignty.
-*   **Edge Performance**: Leveraging **Rust** and **Candle** to bring high-performance inference to consumer hardware.
-*   **Open Source**: Fully open-source software built for the community.
+### 🚀 Project Goals
+*   **Privacy First**: Empowering users with AI that respects data sovereignty.
+*   **Edge Performance**: Leveraging `Rust` and `Candle` to bring high-performance inference to consumer hardware.
+*   **Open Source**: Transparent software built for the community.
 
 ### 🛠️ Tech Stack
 | Component | Technology |
 | :--- | :--- |
 | **Core** | Rust 🦀 |
 | **Frontend** | Svelte 5 + Tauri v2 |
-| **Inference** | Hugging Face Candle / GGUF |
+| **Inference** | Hugging Face Candle |
 
 ---
 
