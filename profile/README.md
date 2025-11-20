@@ -1,7 +1,5 @@
 <div align="center">
 
-# 🦀 Oxide Lab
-
 ### Local. Private. Rusty.
 
 **Oxide Lab** is a personal open research project dedicated to building efficient, privacy-first AI tools.
